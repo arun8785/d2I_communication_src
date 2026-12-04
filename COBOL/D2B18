@@ -34,8 +34,8 @@
           05 WS-EMP-LOC         PIC X(03).
           05 WS-EMP-DESG        PIC X(15).
           05 WS-EMP-SALARY      PIC X(15).
-          05 WS-ADM-DEP         PIC X(15).
-          05 FILLER             PIC X(28).
+          05 WS-ADM-DEP         PIC X(18).
+          05 FILLER             PIC X(25).
 
        01 WS-EMP-STATUSI  PIC 9(2).
        01 WS-EMP-STATUSO  PIC 9(2).
