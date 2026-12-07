@@ -22,11 +22,11 @@
                88  SEND-MAPONLY                 VALUE '3'.
                88  SEND-DATAONLY-ALARM          VALUE '4'.
                88  SEND-DATAONLY-VALUE          VALUE '6'.
-               88  SEND-DATAONLY-VALUE          VALUE '9'.
+               88  SEND-DATAONLY-VALUE          VALUE '5'.
                88  SEND-DATAONLY-VALUE          VALUE '7'.
 
        01 W-CONVERSIONS.
-           05  W-PMT-CNVRT     PIC X(12).
+           05  W-PMT-CNVRT     PIC X(13).
            05  W-PMT-NUMBER
                REDEFINES W-PMT-CNVRT
                                PIC 9(10)V99.
