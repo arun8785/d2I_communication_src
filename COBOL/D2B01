@@ -22,7 +22,7 @@
                88  SEND-MAPONLY                 VALUE '3'.
                88  SEND-DATAONLY-ALARM          VALUE '4'.
                88  SEND-DATAONLY-VALUE          VALUE '6'.
-               88  SEND-DATAONLY-VALUE          VALUE '9'.
+               88  SEND-DATAONLY-VALUE          VALUE '8'.
                88  SEND-DATAONLY-VALUE          VALUE '7'.
 
        01 W-CONVERSIONS.
@@ -93,6 +93,7 @@
 
 
        EPSCMORT-MAINLINE.
+           DISPLAY 'I AM IN MAINLINE".
            MOVE LENGTH OF DFHCOMMAREA to W-COMAREA-LENGTH.
            MOVE DFHCOMMAREA           TO SAVE-COMM-AREA.
            EVALUATE TRUE
